@@ -19,13 +19,13 @@ html {
 /**
  * 1. Remove the margin in all browsers.
  * 2. Set text color and background color.
- * 3. Add google font(s) third-party.
+ * 3. Set font(s) third-party.
  */
 
 body {
   margin: 0; /* 1 */
   color: #000; /* 2 */
-  font-family: Krub, sans-serif; /* 3 */
+  font-family: 'Krub', sans-serif; /* 3 */
   background-color: #ff8fcf; /* 2 */
 }
 
